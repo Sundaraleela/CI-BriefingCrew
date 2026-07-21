@@ -1,0 +1,82 @@
+{
+  "topic": "Cybersecurity Platforms",
+  "topic_key": "3d97262cffce",
+  "generated_at": "20260716T050214Z",
+  "report": "# Competitive Intelligence Briefing: Cybersecurity Platforms\n*Generated: 2026-07-16 05:02 UTC*\n\n## Executive Summary\nResearch was completed for the topic: **Cybersecurity Platforms**. A total of 20 sources were analyzed. Full LLM report generation encountered an error \u2014 raw findings are shown below.\n\n## Competitor Pricing\n- **Center for Internet Security**: Average SMB pricing is $4,502 per year, while average enterprise pricing is $32,340 per year. ([Actual Center for Internet Security Pricing 2026 | See How We Help You Pay Less](https://www.spendhound.com/marketplace/center-for-internet-security-pricing))\n\n## Competitor Product Updates\n- **Palo Alto Networks**: Introduced Idira, a next-generation identity security platform. ([Palo Alto Networks: Leader in Cybersecurity Protection ...](https://www.paloaltonetworks.com))\n- **Cisco**: Launched a new extended detection and response (XDR) platform that integrates network detection and response (NDR) and endpoint detection and response (EDR). ([The 10 Hottest Cybersecurity Tools And Products Of 2023 | CRN](https://www.crn.com/news/security/the-10-hottest-cybersecurity-tools-and-products-of-2023))\n\n## Market Signals\n- The global cybersecurity market size was valued at USD 219 billion in 2023 and is projected to reach USD 578.2 billion by 2033, growing at a CAGR of 10.4%. ([Cyber Security Market Size, Share & Industry Growth - 2033](https://www.alliedmarketresearch.com/cyber-security-market))\n- By 2025, over 45% of enterprise cybersecurity vendors will offer some form of risk-adjusted pricing, up from less than 15% in 2022. ([Pricing for Cybersecurity Solutions: Risk-Based Revenue Models](https://www.getmonetizely.com/articles/pricing-for-cybersecurity-solutions-risk-based-revenue-models))\n\n## References\n*See individual source citations above.*\n\n## Run Metadata\n- Topic: Cybersecurity Platforms\n- Generated: 2026-07-16 05:02 UTC\n- Sources used: 20\n- Failed sources: 0\n- Execution steps: 4\n- Error: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 6000 tokens, but can only afford 5924. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None, 'previous_errors': [{'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 6000 tokens, but can only afford 5924. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}]}}, 'user_id': 'user_3FL6Cym89ft0wWIuyjr2hVXP6a5'}",
+  "analysis": {
+    "competitor_pricing": [
+      {
+        "company": "Center for Internet Security",
+        "detail": "Average SMB pricing is $4,502 per year, while average enterprise pricing is $32,340 per year.",
+        "citation": {
+          "title": "Actual Center for Internet Security Pricing 2026 | See How We Help You Pay Less",
+          "url": "https://www.spendhound.com/marketplace/center-for-internet-security-pricing"
+        }
+      }
+    ],
+    "product_updates": [
+      {
+        "company": "Palo Alto Networks",
+        "update": "Introduced Idira, a next-generation identity security platform.",
+        "citation": {
+          "title": "Palo Alto Networks: Leader in Cybersecurity Protection ...",
+          "url": "https://www.paloaltonetworks.com"
+        }
+      },
+      {
+        "company": "Cisco",
+        "update": "Launched a new extended detection and response (XDR) platform that integrates network detection and response (NDR) and endpoint detection and response (EDR).",
+        "citation": {
+          "title": "The 10 Hottest Cybersecurity Tools And Products Of 2023 | CRN",
+          "url": "https://www.crn.com/news/security/the-10-hottest-cybersecurity-tools-and-products-of-2023"
+        }
+      }
+    ],
+    "market_signals": [
+      {
+        "signal": "The global cybersecurity market size was valued at USD 219 billion in 2023 and is projected to reach USD 578.2 billion by 2033, growing at a CAGR of 10.4%.",
+        "citation": {
+          "title": "Cyber Security Market Size, Share & Industry Growth - 2033",
+          "url": "https://www.alliedmarketresearch.com/cyber-security-market"
+        }
+      },
+      {
+        "signal": "By 2025, over 45% of enterprise cybersecurity vendors will offer some form of risk-adjusted pricing, up from less than 15% in 2022.",
+        "citation": {
+          "title": "Pricing for Cybersecurity Solutions: Risk-Based Revenue Models",
+          "url": "https://www.getmonetizely.com/articles/pricing-for-cybersecurity-solutions-risk-based-revenue-models"
+        }
+      }
+    ],
+    "trends": [
+      {
+        "trend": "Cybersecurity platforms are becoming essential for corporate survival as cyber threats evolve.",
+        "citation": {
+          "title": "Top 10: Cybersecurity Platforms | Cybersecurity Magazine",
+          "url": "https://cybermagazine.com/top10/top-10-cybersecurity-platforms"
+        }
+      },
+      {
+        "trend": "API security vulnerabilities are expected to increase substantially in 2023.",
+        "citation": {
+          "title": "2023 Cybersecurity Trends You Need to Know About | Datos Insights",
+          "url": "https://datos-insights.com/blog/2023-cybersecurity-trends-you-need-to-know-about"
+        }
+      }
+    ],
+    "removed_claims": [],
+    "governance_violations": [],
+    "changes_since_last_briefing": {
+      "new": [],
+      "updated": [],
+      "unchanged_count": 0
+    }
+  },
+  "metadata": {
+    "total_sources": 20,
+    "failed_sources": 0,
+    "step_count": 4,
+    "elapsed_seconds": 114.4728684425354,
+    "governance_flags": []
+  }
+}

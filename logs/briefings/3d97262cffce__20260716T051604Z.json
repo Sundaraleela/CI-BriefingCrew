@@ -1,0 +1,27 @@
+{
+  "topic": "Cybersecurity Platforms",
+  "topic_key": "3d97262cffce",
+  "generated_at": "20260716T051604Z",
+  "report": "# Competitive Intelligence Briefing: Cybersecurity Platforms\n*Generated: 2026-07-16 05:16 UTC*\n\n## Executive Summary\nResearch was completed for the topic: **Cybersecurity Platforms**. A total of 20 sources were analyzed. Full LLM report generation encountered an error \u2014 raw findings are shown below.\n\n\n## References\n*See individual source citations above.*\n\n## Run Metadata\n- Topic: Cybersecurity Platforms\n- Generated: 2026-07-16 05:16 UTC\n- Sources used: 20\n- Failed sources: 0\n- Execution steps: 4\n- Error: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 4000 tokens, but can only afford 3768. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None, 'previous_errors': [{'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 4000 tokens, but can only afford 3768. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}]}}, 'user_id': 'user_3FL6Cym89ft0wWIuyjr2hVXP6a5'}",
+  "analysis": {
+    "competitor_pricing": [],
+    "product_updates": [],
+    "market_signals": [],
+    "trends": [],
+    "removed_claims": [],
+    "governance_violations": [],
+    "changes_since_last_briefing": {
+      "new": [],
+      "updated": [],
+      "unchanged_count": 0
+    },
+    "error": "Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 4096 tokens, but can only afford 3768. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None, 'previous_errors': [{'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 4096 tokens, but can only afford 3768. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}]}}, 'user_id': 'user_3FL6Cym89ft0wWIuyjr2hVXP6a5'}"
+  },
+  "metadata": {
+    "total_sources": 20,
+    "failed_sources": 0,
+    "step_count": 4,
+    "elapsed_seconds": 101.35779309272766,
+    "governance_flags": []
+  }
+}

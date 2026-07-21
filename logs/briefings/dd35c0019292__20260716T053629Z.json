@@ -1,0 +1,98 @@
+{
+  "topic": "Cloud Computing Platforms",
+  "topic_key": "dd35c0019292",
+  "generated_at": "20260716T053629Z",
+  "report": "# Competitive Intelligence Briefing Report\n\n## Executive Summary\nThe cloud computing landscape remains competitive, with AWS leading the market at 30% share, followed by Microsoft Azure at 21% and Google Cloud at 12%. Google Cloud has shown growth in market share and product offerings, while AWS continues to maintain its leadership position. The overall cloud market is experiencing significant growth, with a projected revenue increase and a focus on security and resilience.\n\n## What Changed Since Last Briefing\nThis is the first briefing for this topic \u2014 no prior baseline to compare against.\n\n## Competitor Pricing\n- **AWS**: 30% market share (down from 31% in 2023) [Source: Cloud Provider Comparison 2025](https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025).\n- **Microsoft Azure**: 21% market share (down from 24% in 2023) [Source: Cloud Provider Comparison 2025](https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025).\n- **Google Cloud**: 12% market share (up from 11% in 2023) [Source: Cloud Provider Comparison 2025](https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025).\n\n## Competitor Product Updates\n- **Google Cloud**: Launched 20 new or enhanced products at Google Cloud Next 2023, focusing on AI and cloud infrastructure [Source: Google Cloud Next 2023: The 20 Biggest Product Launches](https://www.crn.com/news/cloud/google-cloud-next-2023-the-20-biggest-product-launches).\n- **AWS**: Named a Leader in the 2023 Gartner Magic Quadrant for Strategic Cloud Platform Services for the thirteenth consecutive year [Source: AWS named as a Leader in 2023 Gartner Magic Quadrant for Strategic Cloud Platform Services for thirteenth year in a row](https://aws.amazon.com/blogs/aws/read-the-2023-gartner-magic-quadrant-for-strategic-cloud-platform-services).\n\n## Market Signals\n- The cloud market is experiencing rapid growth, with $90 billion in revenue in Q4 2024, reflecting a 22% increase from the previous year [Source: Cloud Provider Comparison 2025](https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025).\n- Google Cloud Platform (GCP) achieved $26.3 billion in revenue in 2022, representing a 32% year-over-year increase [Source: How GCP Stacks up to AWS and Azure in 2023](https://hginsights.com/blog/how-gcp-stacks-up-to-aws-and-azure-in-2023).\n\n## Trends\n- There is an increased investment in cloud security and resilience as organizations migrate to the cloud [Source: The Top 5 Cloud Computing Trends In 2023](https://www.forbes.com/sites/bernardmarr/2022/10/17/the-top-5-cloud-computing-trends-in-2023).\n- The cloud computing market is projected to grow to $947.3 billion by 2026 [Source: Cloud Computing Adoption Statistics Across Industries [Updated]](https://zoetalentsolutions.com/cloud-computing-adoption-statistics-across-industries).\n\n## Strategic Recommendations\n1. **Enhance Product Offerings**: Invest in AI and cloud infrastructure to compete effectively with Google Cloud's recent product launches.\n2. **Focus on Security**: Prioritize cloud security solutions to meet the growing demand for secure cloud environments.\n3. **Market Positioning**: Leverage AWS's leadership status in marketing efforts to attract new customers and retain existing ones.\n4. **Monitor Competitor Movements**: Keep a close watch on Microsoft Azure's strategies to address its declining market share.\n5. **Expand Revenue Streams**: Explore new revenue opportunities in emerging markets to capitalize on the projected growth of the cloud computing market.\n\n## References\n1. Cloud Provider Comparison 2025 | Find the Right Provider - [Link](https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025)\n2. Google Cloud Next 2023: The 20 Biggest Product Launches - [Link](https://www.crn.com/news/cloud/google-cloud-next-2023-the-20-biggest-product-launches)\n3. AWS named as a Leader in 2023 Gartner Magic Quadrant for Strategic Cloud Platform Services for thirteenth year in a row - [Link](https://aws.amazon.com/blogs/aws/read-the-2023-gartner-magic-quadrant-for-strategic-cloud-platform-services)\n4. How GCP Stacks up to AWS and Azure in 2023 - [Link](https://hginsights.com/blog/how-gcp-stacks-up-to-aws-and-azure-in-2023)\n5. The Top 5 Cloud Computing Trends In 2023 - [Link](https://www.forbes.com/sites/bernardmarr/2022/10/17/the-top-5-cloud-computing-trends-in-2023)\n6. Cloud Computing Adoption Statistics Across Industries [Updated] - [Link](https://zoetalentsolutions.com/cloud-computing-adoption-statistics-across-industries)\n\n## Run Metadata\n- Topic: Cloud Computing Platforms\n- Report generated: 2026-07-16 05:36 UTC\n- Sources used: 20\n- Failed sources: 0\n- Step count: 4",
+  "analysis": {
+    "competitor_pricing": [
+      {
+        "company": "AWS",
+        "detail": "AWS maintains leadership with 30% market share (down from 31% in 2023).",
+        "citation": {
+          "title": "Cloud Provider Comparison 2025 | Find the Right Provider",
+          "url": "https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025"
+        }
+      },
+      {
+        "company": "Microsoft Azure",
+        "detail": "Microsoft Azure follows with 21% market share (down from 24% in 2023).",
+        "citation": {
+          "title": "Cloud Provider Comparison 2025 | Find the Right Provider",
+          "url": "https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025"
+        }
+      },
+      {
+        "company": "Google Cloud",
+        "detail": "Google Cloud holds approximately 12% market share (up from 11% in 2023).",
+        "citation": {
+          "title": "Cloud Provider Comparison 2025 | Find the Right Provider",
+          "url": "https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025"
+        }
+      }
+    ],
+    "product_updates": [
+      {
+        "company": "Google Cloud",
+        "update": "Google Cloud launched 20 new or enhanced products at Google Cloud Next 2023, focusing on AI and cloud infrastructure.",
+        "citation": {
+          "title": "Google Cloud Next 2023: The 20 Biggest Product Launches",
+          "url": "https://www.crn.com/news/cloud/google-cloud-next-2023-the-20-biggest-product-launches"
+        }
+      },
+      {
+        "company": "AWS",
+        "update": "AWS was named a Leader in the 2023 Gartner Magic Quadrant for Strategic Cloud Platform Services for the thirteenth year in a row.",
+        "citation": {
+          "title": "AWS named as a Leader in 2023 Gartner Magic Quadrant for Strategic Cloud Platform Services for thirteenth year in a row",
+          "url": "https://aws.amazon.com/blogs/aws/read-the-2023-gartner-magic-quadrant-for-strategic-cloud-platform-services"
+        }
+      }
+    ],
+    "market_signals": [
+      {
+        "signal": "The cloud market continues growing fast, with $90 billion in revenue in Q4 2024 alone, up 22% from the previous year.",
+        "citation": {
+          "title": "Cloud Provider Comparison 2025 | Find the Right Provider",
+          "url": "https://www.aliz.ai/en/blog/cloud-provider-comparison-finding-the-right-fit-for-your-business-in-2025"
+        }
+      },
+      {
+        "signal": "GCP achieved $26.3 billion in revenue in 2022, representing a 32% increase year-over-year.",
+        "citation": {
+          "title": "How GCP Stacks up to AWS and Azure in 2023",
+          "url": "https://hginsights.com/blog/how-gcp-stacks-up-to-aws-and-azure-in-2023"
+        }
+      }
+    ],
+    "trends": [
+      {
+        "trend": "Increased investment in cloud security and resilience is expected as organizations migrate to the cloud.",
+        "citation": {
+          "title": "The Top 5 Cloud Computing Trends In 2023",
+          "url": "https://www.forbes.com/sites/bernardmarr/2022/10/17/the-top-5-cloud-computing-trends-in-2023"
+        }
+      },
+      {
+        "trend": "The cloud computing market is projected to grow to $947.3 billion by 2026.",
+        "citation": {
+          "title": "Cloud Computing Adoption Statistics Across Industries [Updated]",
+          "url": "https://zoetalentsolutions.com/cloud-computing-adoption-statistics-across-industries"
+        }
+      }
+    ],
+    "removed_claims": [],
+    "governance_violations": [],
+    "changes_since_last_briefing": {
+      "new": [],
+      "updated": [],
+      "unchanged_count": 0
+    }
+  },
+  "metadata": {
+    "total_sources": 20,
+    "failed_sources": 0,
+    "step_count": 4,
+    "elapsed_seconds": 44.623825788497925,
+    "governance_flags": []
+  }
+}

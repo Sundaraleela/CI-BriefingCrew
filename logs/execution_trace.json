@@ -1,0 +1,1090 @@
+[
+  {
+    "timestamp": "2026-07-15T15:25:02.281113Z",
+    "topic": "AI Coding Assistants",
+    "status": "error",
+    "step_count": 2,
+    "elapsed_seconds": 0.0,
+    "errors": [
+      "Researcher error: tavily-python is not installed. Run: pip install tavily-python"
+    ],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "error": "tavily-python is not installed. Run: pip install tavily-python"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 0,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-15T15:50:59.820152Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 31.856658935546875,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-15T16:33:33.661400Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 30.24959897994995,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-15T18:36:24.762264Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 26.308040380477905,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T00:39:15.970985Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 44.56353235244751,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T00:58:59.210813Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 23.42938995361328,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T01:02:19.557174Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 10.536249876022339,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T01:04:58.983679Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 10.161958456039429,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T01:07:34.232606Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 7.060676336288452,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T01:08:20.237250Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 10.40023159980774,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 5 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1104 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "AI Coding Assistants pricing plans 2024",
+      "AI Coding Assistants competitors comparison",
+      "AI Coding Assistants product updates news",
+      "AI Coding Assistants market trends",
+      "AI Coding Assistants key players analysis"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T01:11:57.687835Z",
+    "topic": "AI Coding Assistants",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 38.87727952003479,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 7 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 3, Updates: 0, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 4025 chars, 7 citations"
+      }
+    ],
+    "search_queries": [
+      "AI coding assistants competitor pricing comparison 2023",
+      "recent product launches AI coding tools 2023",
+      "market trends in AI coding assistants 2023",
+      "key players in AI coding assistant market and their strategies 2023",
+      "feature updates in AI coding assistants 2023",
+      "customer adoption rates of AI coding assistants 2023",
+      "impact of AI coding assistants on software development industry 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T01:35:03.786273Z",
+    "topic": "Cybersecurity Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 86.54147481918335,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 3583 chars, 6 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing models for leading cybersecurity platforms 2023",
+      "recent product launches in cybersecurity software 2023",
+      "latest feature updates from top cybersecurity companies 2023",
+      "market trends in cybersecurity solutions 2023",
+      "strategic partnerships among key players in the cybersecurity industry 2023",
+      "analysis of competitive positioning of major cybersecurity platforms 2023",
+      "emerging technologies in cybersecurity and their market impact 2023",
+      "regulatory changes affecting cybersecurity platforms in 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T01:40:02.205387Z",
+    "topic": "Cybersecurity Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 26.98563575744629,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 1, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 4283 chars, 7 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing plans for leading cybersecurity platforms 2023",
+      "recent product launches in cybersecurity software 2023",
+      "latest feature updates from top cybersecurity companies 2023",
+      "market trends in cybersecurity solutions 2023",
+      "strategic partnerships among key players in the cybersecurity industry 2023",
+      "emerging technologies in cybersecurity platforms 2023",
+      "competitive analysis of major cybersecurity vendors 2023",
+      "customer satisfaction ratings for cybersecurity platforms 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T01:47:16.795534Z",
+    "topic": "Cybersecurity Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 23.427298069000244,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 4415 chars, 6 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing models for leading cybersecurity platforms 2023",
+      "recent product launches in cybersecurity software 2023",
+      "latest feature updates from top cybersecurity companies 2023",
+      "market trends in cybersecurity solutions 2023",
+      "strategic partnerships among key players in the cybersecurity industry 2023",
+      "emerging technologies in cybersecurity platforms 2023",
+      "competitive analysis of cybersecurity service providers 2023",
+      "customer satisfaction trends in cybersecurity platforms 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T02:31:28.205958Z",
+    "topic": "Project Management Software",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 67.44395184516907,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 1, Updates: 0, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 4301 chars, 7 citations"
+      }
+    ],
+    "search_queries": [
+      "2023 competitor pricing comparison for project management software",
+      "recent product launches in project management software 2023",
+      "feature updates in leading project management tools 2023",
+      "market trends in project management software industry 2023",
+      "key players in project management software and their strategic moves 2023",
+      "customer reviews and satisfaction ratings for project management software 2023",
+      "emerging technologies in project management software 2023",
+      "impact of remote work on project management software features 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T02:33:46.495866Z",
+    "topic": "Cloud Computing Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 73.55200147628784,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 2, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 4499 chars, 6 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing plans for major cloud computing platforms 2023",
+      "recent product launches in cloud computing services 2023",
+      "latest feature updates from AWS, Azure, and Google Cloud 2023",
+      "market trends in cloud computing adoption and growth 2023",
+      "strategic partnerships in the cloud computing industry 2023",
+      "key players in cloud computing and their market share 2023",
+      "impact of regulatory changes on cloud computing platforms 2023",
+      "emerging technologies in cloud computing and their implications 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T05:02:16.866732Z",
+    "topic": "Cybersecurity Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 114.4728684425354,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 1, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 2571 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing models for leading cybersecurity platforms 2023",
+      "recent product launches in cybersecurity software 2023",
+      "latest feature updates from top cybersecurity companies 2023",
+      "market trends in cybersecurity solutions 2023",
+      "strategic partnerships among key players in the cybersecurity industry 2023",
+      "emerging technologies in cybersecurity platforms 2023",
+      "competitive analysis of cybersecurity service providers 2023",
+      "investments and acquisitions in the cybersecurity sector 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T05:16:05.625792Z",
+    "topic": "Cybersecurity Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 101.35779309272766,
+    "errors": [
+      "Analyst error: Error code: 402 - {'error': {'message': 'This request requires more credits, or fewer max_tokens. You requested up to 4096 tokens, but can only afford 3768. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account', 'code': 402, 'metadata': {'provider_name': None, 'previous_errors': [{'code': 402, 'message': 'This request requires more credits, or fewer max_tokens. You requested up to 4096 tokens, but can only afford 3768. To increase, visit https://openrouter.ai/settings/credits and upgrade to a paid account'}]}}, 'user_id': 'user_3FL6Cym89ft0wWIuyjr2hVXP6a5'}"
+    ],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 0, Updates: 0, Signals: 0, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 1109 chars, 0 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing models for leading cybersecurity platforms 2023",
+      "recent product launches in cybersecurity software 2023",
+      "latest feature updates from top cybersecurity companies 2023",
+      "market trends in cybersecurity solutions 2023",
+      "strategic partnerships among major cybersecurity firms 2023",
+      "emerging players in the cybersecurity market 2023",
+      "impact of regulatory changes on cybersecurity platform offerings 2023",
+      "customer adoption rates of cybersecurity platforms in 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T05:33:20.435124Z",
+    "topic": "Cybersecurity Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 39.95402789115906,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 8, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 5703 chars, 12 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing models for leading cybersecurity platforms 2023",
+      "recent product launches in cybersecurity software 2023",
+      "latest feature updates from top cybersecurity companies 2023",
+      "market trends in cybersecurity solutions 2023",
+      "strategic partnerships among key players in the cybersecurity industry 2023",
+      "emerging technologies in cybersecurity platforms 2023",
+      "analysis of customer adoption rates for cybersecurity services 2023",
+      "competitive landscape of cybersecurity vendors 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T05:36:29.836034Z",
+    "topic": "Cloud Computing Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 44.623825788497925,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 3, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 4828 chars, 9 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing plans for major cloud computing platforms 2023",
+      "recent product launches in cloud computing services 2023",
+      "latest feature updates from AWS, Azure, and Google Cloud 2023",
+      "market trends in cloud computing adoption and growth 2023",
+      "strategic partnerships in the cloud computing industry 2023",
+      "key players in cloud computing and their market share 2023",
+      "impact of regulatory changes on cloud computing platforms 2023",
+      "emerging technologies in cloud computing and their implications 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T05:42:47.795356Z",
+    "topic": "Cloud Computing Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 25.462985277175903,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 7 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 3, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 4692 chars, 7 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing plans for major cloud computing platforms 2023",
+      "recent product launches in cloud computing services 2023",
+      "latest feature updates from AWS, Azure, and Google Cloud 2023",
+      "market trends in cloud computing adoption and growth 2023",
+      "strategic partnerships in the cloud computing industry 2023",
+      "key players in cloud computing and their market share 2023",
+      "impact of regulatory changes on cloud computing platforms 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T05:44:20.411864Z",
+    "topic": "how is the gold market in india",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 39.5231568813324,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 2, Updates: 0, Signals: 3, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 4910 chars, 7 citations"
+      }
+    ],
+    "search_queries": [
+      "current gold prices in India October 2023",
+      "India gold market trends 2023",
+      "recent gold product launches in India 2023",
+      "major gold retailers in India pricing strategies 2023",
+      "impact of government policies on gold market in India 2023",
+      "key players in India's gold market and their strategic moves 2023",
+      "gold import regulations in India 2023",
+      "consumer demand for gold jewelry in India 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T05:45:34.327223Z",
+    "topic": "Cybersecurity Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 32.94734215736389,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 8, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 5692 chars, 12 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing models for leading cybersecurity platforms 2023",
+      "recent product launches in cybersecurity solutions 2023",
+      "latest feature updates from major cybersecurity vendors 2023",
+      "market trends in cybersecurity software adoption 2023",
+      "strategic partnerships among key players in the cybersecurity industry 2023",
+      "analysis of top cybersecurity platforms and their pricing strategies 2023",
+      "emerging technologies in cybersecurity and their market impact 2023",
+      "competitive landscape of cybersecurity platforms and their market positioning 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  },
+  {
+    "timestamp": "2026-07-16T05:55:17.676271Z",
+    "topic": "Cybersecurity Platforms",
+    "status": "completed",
+    "step_count": 4,
+    "elapsed_seconds": 37.1592116355896,
+    "errors": [],
+    "agent_trace": [
+      {
+        "step": 1,
+        "agent": "Supervisor",
+        "action": "planning",
+        "result": "Generated 8 queries"
+      },
+      {
+        "step": 2,
+        "agent": "Researcher",
+        "action": "web_search",
+        "result": "20 sources, 0 failures"
+      },
+      {
+        "step": 3,
+        "agent": "Analyst",
+        "action": "analysis",
+        "result": "Pricing: 8, Updates: 2, Signals: 2, Removed: 0, Violations: 0"
+      },
+      {
+        "step": 4,
+        "agent": "Writer",
+        "action": "report_generation",
+        "result": "Report: 5281 chars, 12 citations"
+      }
+    ],
+    "search_queries": [
+      "current pricing models for leading cybersecurity platforms 2023",
+      "recent product launches in cybersecurity software 2023",
+      "latest feature updates from top cybersecurity companies",
+      "market trends in cybersecurity solutions 2023",
+      "strategic partnerships among key players in the cybersecurity industry",
+      "emerging technologies in cybersecurity platforms 2023",
+      "analysis of competitive positioning in the cybersecurity market",
+      "customer satisfaction ratings for major cybersecurity platforms 2023"
+    ],
+    "total_sources": 20,
+    "failed_sources_count": 0,
+    "governance_flags": []
+  }
+]
